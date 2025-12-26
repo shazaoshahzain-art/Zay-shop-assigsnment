@@ -1,0 +1,86 @@
+.email{
+background-color: rgb(6, 6, 71);
+display: flex;
+gap: 20px;
+color: white;
+padding: 0%;
+font: 1em sans-serif;
+}
+.size{
+font-size: 60px;
+margin-top: 15px;
+color: green;
+}
+.flex{
+display: flex;
+gap: 180px;
+margin-left: 500px;
+font: 1.5em sans-serif;
+margin-top: -50px;
+color: black;
+}
+.imageicon{
+margin-top: -20px;
+
+}
+#carouselExampleIndicators{
+    margin-top: 30px;
+}
+.page2{
+    font: 1em sans-serif;
+text-align: center;
+font-size: 60px;
+margin-top: 100px;
+}
+.font{
+font: 1.3em sans-serif;
+text-align: center;
+}
+.border1{
+border: 1px solid black;
+width: 350px;
+height: 350px;
+border-radius: 100%;
+}
+.border3{
+border: 1px solid black;
+width: 350px;
+height: 350px;
+border-radius: 100%;
+}
+.border3{
+border: 1px solid rgb(189, 184, 184);
+width: 350px;
+height: 350px;
+border-radius: 100%;
+}
+.borderscroll{
+display: flex;
+margin-left: 200px;
+gap: 130px;
+margin-top: 130PX;
+}
+.name{
+display: flex;
+gap: 410px;
+margin-left: 300px;
+margin-top: 30px;
+font-weight: bold;
+
+}
+.button{
+display: flex;
+gap: 410px;
+margin-left: 320px;
+margin-top: 20px;
+}
+#page3{
+    height: 1000px;
+background-color: rgb(238, 236, 236);
+}
+.page3h1first{
+font: 3em sans-serif;
+text-align: center;
+margin-top: 150px;
+
+}

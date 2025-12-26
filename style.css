@@ -1,0 +1,340 @@
+.email{
+background-color: rgb(6, 6, 71);
+display: flex;
+gap: 20px;
+color: white;
+padding: 0%;
+font: 1em sans-serif;
+}
+.size{
+font-size: 60px;
+margin-top: 15px;
+color: green;
+}
+.flex{
+display: flex;
+gap: 180px;
+margin-left: 500px;
+font: 1.5em sans-serif;
+margin-top: -50px;
+color: black;
+}
+.imageicon{
+margin-top: -20px;
+
+}
+#carouselExampleIndicators{
+    margin-top: 30px;
+}
+.page2{
+    font: 1em sans-serif;
+text-align: center;
+font-size: 60px;
+margin-top: 100px;
+}
+.font{
+font: 1.3em sans-serif;
+text-align: center;
+}
+.border1{
+border: 1px solid black;
+width: 350px;
+height: 350px;
+border-radius: 100%;
+}
+.border3{
+border: 1px solid black;
+width: 350px;
+height: 350px;
+border-radius: 100%;
+}
+.border3{
+border: 1px solid rgb(189, 184, 184);
+width: 350px;
+height: 350px;
+border-radius: 100%;
+}
+.borderscroll{
+display: flex;
+margin-left: 200px;
+gap: 130px;
+margin-top: 130PX;
+}
+.name{
+display: flex;
+gap: 410px;
+margin-left: 300px;
+margin-top: 30px;
+font-weight: bold;
+
+}
+.button{
+display: flex;
+gap: 410px;
+margin-left: 320px;
+margin-top: 20px;
+}
+#page3{
+    height: 1050px;
+background-color: rgb(228, 222, 222);
+margin-top: 130px;
+}
+.page3h1first{
+font: 1em sans-serif;
+text-align: center;
+position: relative;
+top: 80px;
+font-size: 60px;
+font: 400 sans-serif;
+}
+.textsize{
+font: 1em sans-serif;
+font-size: 23px;
+}
+.sellbox1{
+border: 1px solid rgb(170, 167, 167);
+width: 450px;
+height: 650px;
+margin-top: 130px;
+background-color: white;
+}
+.sellbox2{
+border: 1px solid rgb(170, 167, 167);
+width: 450px;
+height: 650px;
+margin-top: 130px;
+background-color: white;
+}
+.sellbox3{
+border: 1px solid rgb(170, 167, 167);
+width: 450px;
+height: 650px;
+margin-top: 130px;
+background-color: white;
+}
+.sellflex{
+display: flex;
+gap: 40px;
+margin-left: 130px;
+}
+.light{
+    width: 448px;
+}
+.watchbro{
+      width: 448px;
+}
+.camerbrod{
+       width: 448px;
+}
+.rating-box{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      width:420px;
+      font-family:Arial, sans-serif;
+
+    }
+    .stars{
+      font-size:20px;
+ color:#f5c518;
+       font-size: 30px;
+       margin-left: 10px;
+       margin-top: 10px;
+    }
+    .stars .gray{
+      color:#ccc;
+        
+    }
+    .price{
+      color:#b5b5b5;
+      font-size:16px;
+            font-size: 25px;
+            margin-top: 10px;
+    }
+    .gymweight{
+font: 2.1em sans-serif;
+margin-top: 20px;
+margin-left: 13px;
+    }
+    .textwerght{
+font: 1.4em sans-serif;
+margin-left: 15px;
+    }
+    .textgrayweight{
+font: 1em sans-serif;
+color: #b5b5b5;
+margin-top: 50px;
+margin-left: 20px;
+font: 1.4em sans-serif;
+    }
+.page4{
+background-color: rgb(32, 32, 53);
+height: 680px;
+}
+.page4displayflex{
+display: flex;
+color: #ccc;
+position: relative;
+top: 70px;
+gap: 370px;
+margin-left: 130px;
+}
+.h2coloursize{
+color: rgb(69, 179, 69);
+font-size: 40px;
+
+}
+.text2colur{
+font-size: 40px;
+
+}
+.linecolour{
+color: white;
+width: 400px;
+margin-top: 70px;
+margin-left: 130px;
+
+}
+
+.linecolour2{
+color: white;
+width: 400px;
+margin-top: 70px;
+margin-left: 670px;
+margin-top: -18px;
+}
+
+.linecolour3{
+color: white;
+width: 400px;
+margin-top: 70px;
+margin-left: 1200px;
+margin-top: -18px;
+}
+.numberdesin{
+color: #ccc;
+font: 1.5em sans-serif;
+margin-top: 40px;
+margin-left: 130px;
+gap: 50px;
+}
+.shoesnameflex{
+margin-left: 550px;
+margin-top: -140px;
+justify-content: space-around;
+}
+.text3{
+margin-left: 1080px;
+margin-top: -300px;
+}
+.hrlinecolour{
+    color: #ccc;
+margin-top: 140px;
+width: 1300px;
+margin-left: 190px;
+
+}
+.facebookpi{
+margin-top: 30px;
+margin-left: 190px;
+gap: 20px;
+display: flex;
+}
+.searchbox{
+border: 1px solid rgb(92, 92, 109);
+width: 400px;
+height: 50px;
+margin-left: 1100px;
+margin-top: -60px;
+}
+.searchsetting{
+height: 50px;
+width: 150px;
+margin-left: 300px;
+margin-top: -1px;
+background-color: rgb(27, 160, 27);
+color: white;
+font: 1.3em sans-serif;
+}
+.page6{
+background-color: rgb(8, 8, 65);
+margin-top: 60px;
+height: 100px;
+}
+.pagecolour6{
+color: #ccc;
+font: 1.5em sans-serif;
+position: relative;
+top: 40px;
+margin-left: 180px;
+}
+.Aboutfirstimagepage{
+margin-top: 30px;
+}
+.firstimageh1{
+font: 4.2em sans-serif;
+text-align: center;
+margin-top: 90px;
+}
+.firstimagep1{
+text-align: center;
+font: 1.3em sans-serif;
+}
+.fourseletmap{
+border: 1px solid black;
+width: 300px;
+height: 250px;
+}
+.threeboxpicselect{
+display: flex;
+gap: 100px;
+margin-left: 270px;
+margin-top: 20px;
+
+}
+.firstselechimaage{
+
+margin-top: 50px;
+
+}
+.selectimagetruckptag{
+margin-top: 30px;
+font: 1.4em sans-serif;
+font-weight: 600;
+}
+.selectimagetruckptag2{
+    margin-top: 30px;
+font: 1.4em sans-serif;
+font-weight: 600;
+}
+.page2hight{
+height: 1380px;
+}
+.OurBrandspage{
+
+background-color: #ccc;
+height: 500px;
+}
+.OurBrandspagetag1{
+text-align: center;
+font: 4.2em sans-serif;
+position: relative;
+top: 100px;
+}
+.ptag2{
+text-align: center;
+font: 1.3em sans-serif;
+position: relative;
+top: 110px;
+}
+.courselpic{
+margin-top: 180px;
+margin-left: 520px;
+}
+
+
+
+
+
+
+
